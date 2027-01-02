@@ -1,12 +1,12 @@
 ### AnyKernel3 Ramdisk Mod Script
 ## osm0sis @ xda-developers
-## canisMajor-perf customization by joris
+## canisMajor-perf customization by joriss
 
 
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=canisMajor-perf by joris
+kernel.string=canisMajor-perf by joriss
 do.devicecheck=1
 do.modules=0
 do.systemless=1

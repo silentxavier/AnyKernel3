@@ -65,8 +65,7 @@ ui_print '++++++++++++++++++++++++++++++++++++++++';
 ui_print '++++++++++++++++++++ .++++++++++++++++++';
 ui_print '----------------------------------------';
 ui_print '   c a n i s M a j o r - p e r f';
-ui_print '   by joris';
-ui_print '   Anykernel3 by osm0sis @xda-developer';
+ui_print '   by joriss';
 ui_print ' ';
 
 # boot install
